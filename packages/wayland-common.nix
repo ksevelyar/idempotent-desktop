@@ -45,7 +45,6 @@
     rofimoji
 
     lxappearance
-    pinentry-gtk2
     libva-utils
   ];
 }

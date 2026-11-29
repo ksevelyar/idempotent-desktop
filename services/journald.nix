@@ -1,7 +1,3 @@
-{
-  pkgs,
-  lib,
-  ...
-}: {
-  services.journald.extraConfig = lib.mkDefault "SystemMaxUse=500M";
+{lib, ...}: {
+  services.journald.settings.Journal.SystemMaxUse = lib.mkDefault "500M";
 }

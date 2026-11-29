@@ -5,6 +5,7 @@
   ...
 }: {
   programs.command-not-found.enable = true;
+  programs.direnv.enable = true;
   programs.fish.enable = true;
   programs.mosh.enable = true;
   programs.ssh = {
@@ -24,7 +25,6 @@
     inputs.shodan.packages.${pkgs.stdenv.hostPlatform.system}.default
     strace
     nix-tree
-    direnv
     bat
     cachix
     ccze

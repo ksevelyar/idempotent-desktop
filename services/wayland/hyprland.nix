@@ -68,9 +68,9 @@
           set WINDOW_WORKSPACE (hyprctl clients -j | jq -r --arg addr "$WINDOW_ADDR" '.[] | select(.address == $addr) | .workspace.id')
 
           if [ "$WINDOW_WORKSPACE" = "$CURRENT_WORKSPACE" ]
-            hyprctl dispatch movetoworkspacesilent "$HIDDEN_WORKSPACE,address:$WINDOW_ADDR"
+            hyprctl dispatch "hl.dsp.window.move({ workspace = '$HIDDEN_WORKSPACE', window = 'address:$WINDOW_ADDR', follow = false })"
           else
-            hyprctl dispatch movetoworkspace "$CURRENT_WORKSPACE,address:$WINDOW_ADDR"
+            hyprctl dispatch "hl.dsp.window.move({ workspace = '$CURRENT_WORKSPACE', window = 'address:$WINDOW_ADDR', follow = true })"
           end
         end
     '';
