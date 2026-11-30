@@ -172,11 +172,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795992216,
-        "narHash": "sha256-laWkfXjtrkLC5DJfq3t7jAx0YvmEkIwEaRB0AGt16yE=",
+        "lastModified": 1796080572,
+        "narHash": "sha256-tCDWX2IqF8To8gtO54vNSpMVJYZzRMpiC1RMj/dV9n4=",
         "owner": "ksevelyar",
         "repo": "shodan",
-        "rev": "c0fa7e8a59412dbc48dfc04fcd0fc24a99b7f540",
+        "rev": "fdca08786297267e540568aabb1d0ed812519db7",
         "type": "github"
       },
       "original": {
