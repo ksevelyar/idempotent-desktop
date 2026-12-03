@@ -58,13 +58,26 @@ args @ {
     wifi2.connection.autoconnect-priority = 1;
   };
 
-  networking.firewall.trustedInterfaces = ["skynet"];
-  networking.wireguard.interfaces.skynet = {
-    ips = ["10.10.10.3/24"];
-    privateKeyFile = config.age.secrets.wg-laundry.path;
+  age.secrets.amneziawg-laundry.file = ../secrets/ksevelyar/amneziawg-laundry.age;
+
+  networking.wg-quick.interfaces.skynet = {
+    type = "amneziawg";
+    address = ["10.10.10.3/24"];
+    privateKeyFile = config.age.secrets.amneziawg-laundry.path;
+    extraOptions = {
+      Jc = 4;
+      Jmin = 8;
+      Jmax = 80;
+      S1 = 41;
+      S2 = 72;
+      H1 = 213421;
+      H2 = 425731;
+      H3 = 739391;
+      H4 = 923743;
+    };
     peers = [
       {
-        publicKey = "U5Yho/fX8/b8ZepkpB16ye0JOweRbMO6CHmvu/+v7Gk=";
+        publicKey = "8RzCwFfyGkZ0Yu/uoO+Du2+v+lT8fY0ERoPO0RQvlBU=";
         endpoint = "212.109.193.139:444";
         allowedIPs = ["10.10.10.0/24"];
         persistentKeepalive = 25;

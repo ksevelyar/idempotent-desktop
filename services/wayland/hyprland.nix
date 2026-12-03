@@ -31,8 +31,10 @@
     ly = {
       enable = true;
       settings = {
-        hide_version_string = true;
-        hide_key_hints = true;
+        corner_top_left = "";
+        corner_top_right = "";
+        corner_bottom_left = "";
+        corner_bottom_right = "";
       };
     };
   };

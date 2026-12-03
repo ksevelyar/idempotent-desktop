@@ -17,6 +17,7 @@ in {
   # ksevelyar
   "secrets/ksevelyar/xray.age".publicKeys = [ksevelyar hk47 laundry];
   "secrets/ksevelyar/amneziawg-hk47.age".publicKeys = [ksevelyar hk47];
+  "secrets/ksevelyar/amneziawg-laundry.age".publicKeys = [ksevelyar laundry];
   "secrets/ksevelyar/wg-hk47.age".publicKeys = [ksevelyar hk47];
   "secrets/ksevelyar/wg-laundry.age".publicKeys = [ksevelyar laundry];
   "secrets/ksevelyar/environment-variables.age".publicKeys = [ksevelyar hk47];
