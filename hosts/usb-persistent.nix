@@ -111,7 +111,6 @@ args @ {
 
   networking.hostName = lib.mkForce "id";
   networking.networkmanager.enable = true; # nmtui for wi-fi
-  networking.wireless.enable = lib.mkForce false;
 
   environment.systemPackages = with pkgs; [
     inputs.shodan.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -147,7 +146,5 @@ args @ {
     alacritty
     gparted
     brightnessctl
-
-    discord-canary
   ];
 }

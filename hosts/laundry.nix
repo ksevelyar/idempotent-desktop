@@ -189,7 +189,7 @@ args @ {
   };
 
   fileSystems."/boot" = {
-    device = "/dev/disk/by-label/SYSTEM";
+    device = "/dev/disk/by-label/boot";
     fsType = "vfat";
   };
 }

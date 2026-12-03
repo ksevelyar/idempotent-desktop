@@ -17,3 +17,4 @@ jobs:
     - run: nix fmt -- --check --exclude ./.git .
     - run: nix flake check
     - run: nix build .#nixosConfigurations.usb-persistent.config.system.build.toplevel
+    - run: nix build .#nixosConfigurations.usb-persistent.pkgs.discord-canary

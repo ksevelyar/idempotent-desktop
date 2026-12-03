@@ -25,6 +25,8 @@
     enable = true;
   };
 
+  security.soteria.enable = true;
+
   services.speechd.enable = false;
   services.displayManager = {
     defaultSession = "hyprland";

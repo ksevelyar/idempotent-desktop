@@ -81,5 +81,4 @@
 
   networking.hostName = lib.mkForce "id";
   networking.networkmanager.enable = true; # nmtui for wi-fi
-  networking.wireless.enable = lib.mkForce false;
 }
