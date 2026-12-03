@@ -40,11 +40,23 @@ window#waybar {
     background-color: @fg3;
 }
 
-#battery.warning {
-    color: @bg;
-    background-color: @fg3;
+@keyframes battery-acid {
+    0% { color: #c6ff00; }
+    12.5% { color: #f5ff00; }
+    25% { color: #ff9f00; }
+    37.5% { color: #ff3d57; }
+    50% { color: #ff3cac; }
+    62.5% { color: #ca5cff; }
+    75% { color: #00cfff; }
+    87.5% { color: #00ff9c; }
+    100% { color: #c6ff00; }
 }
-#battery.critical {
-    color: @bg;
-    background-color: @white;
+
+#battery.warning:not(.charging),
+#battery.critical:not(.charging) {
+    background-color: transparent;
+    animation-name: battery-acid;
+    animation-duration: 8s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
 }

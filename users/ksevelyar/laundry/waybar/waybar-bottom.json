@@ -21,12 +21,16 @@
   ],
   "battery": {
     "states": {
-      "warning": 30,
+      "warning": 25,
       "critical": 15
     },
     "format": "<span color='#6a6a7a'>󰁹</span> {capacity}%",
     "format-charging": "<span color='#6a6a7a'>󰚥</span> {capacity}%",
     "format-plugged": "<span color='#6a6a7a'>󰚥</span> {capacity}%",
+    "format-warning": "󰁹 {capacity}%",
+    "format-critical": "󰁹 {capacity}%",
+    "format-plugged-warning": "󰚥 {capacity}%",
+    "format-plugged-critical": "󰚥 {capacity}%",
     "tooltip-format": "{time}",
     "format-time": "{H}:{M}",
   },
