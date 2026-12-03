@@ -2,7 +2,6 @@ args @ {
   inputs,
   lib,
   pkgs,
-  pkgs-unstable,
   ...
 }: {
   imports = [
@@ -115,7 +114,7 @@ args @ {
   networking.wireless.enable = lib.mkForce false;
 
   environment.systemPackages = with pkgs; [
-    pkgs-unstable.pi-coding-agent
+    inputs.shodan.packages.${pkgs.stdenv.hostPlatform.system}.default
     xray
     zoxide
     bat

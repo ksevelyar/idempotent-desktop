@@ -1,7 +1,6 @@
 {
   inputs,
   pkgs,
-  pkgs-unstable,
   lib,
   ...
 }: {
@@ -38,7 +37,7 @@
   environment.defaultPackages = [];
   environment.systemPackages = with pkgs; [
     bash
-    pkgs-unstable.pi-coding-agent
+    inputs.shodan.packages.${pkgs.stdenv.hostPlatform.system}.default
     xray
     zoxide
     bat
