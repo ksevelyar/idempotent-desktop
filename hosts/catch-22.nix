@@ -38,7 +38,6 @@ args @ {
     ../services/net/firewall-desktop.nix
     ../services/net/sshd.nix
     ../services/net/avahi.nix
-    # ../services/net/dns.nix
   ];
 
   hardware.nvidia.package = config.boot.kernelPackages.nvidiaPackages.legacy_580;

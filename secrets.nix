@@ -12,13 +12,11 @@ let
   systems = [hk47 laundry pepes speedDemon];
 in {
   # shared
-  "secrets/shared/idempotent-desktop.age".publicKeys = users ++ systems;
   "secrets/shared/network-manager.age".publicKeys = users ++ systems;
 
   # ksevelyar
   "secrets/ksevelyar/xray.age".publicKeys = [ksevelyar hk47 laundry];
   "secrets/ksevelyar/wg-hk47.age".publicKeys = [ksevelyar hk47];
-  "secrets/ksevelyar/awg-hk47.age".publicKeys = [ksevelyar hk47];
   "secrets/ksevelyar/wg-laundry.age".publicKeys = [ksevelyar laundry];
   "secrets/ksevelyar/environment-variables.age".publicKeys = [ksevelyar hk47];
 

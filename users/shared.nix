@@ -177,8 +177,7 @@
 
       home.file.".npmrc".source = ../users/shared/.npmrc;
 
-      # FIXME: lua config requires 5.0
-      home.file.".config/swayimg/init.lua".source = ../users/shared/nvim/init.lua;
+      home.file.".config/swayimg/init.lua".source = ../users/shared/swayimg.lua;
 
       home.file.".iex.exs".source = ../users/shared/.iex.exs;
 

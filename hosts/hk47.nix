@@ -50,7 +50,6 @@ args @ {
     ../services/net/wireguard.nix
     ../services/net/avahi.nix
     ../services/net/network-manager.nix
-    # ../services/net/dns.nix
 
     ../services/vm/docker.nix
   ];
