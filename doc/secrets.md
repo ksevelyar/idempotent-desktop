@@ -9,7 +9,7 @@ Generate an Ed25519 SSH key for each user or system that needs access to a secre
 Ed25519 is a modern, compact choice for SSH. If you use RSA, choose a key of at least 2048 bits. See [Upgrade your SSH key to Ed25519](https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54).
 
 ### Declare a secret
-Add the secret and its authorized recipients to `secrets.nix`:
+Add the secret and its authorized recipients to `agenix-rules.nix`:
 ```nix
 "secrets/ksevelyar/xray.age".publicKeys = [ ksevelyar hk47 ];
 ```
