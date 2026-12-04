@@ -1,5 +1,5 @@
 # Connect a host to Skynet
-Skynet is a virtual network that connects hosts across internet providers without manual router configuration. All hosts connect through a [hub](https://github.com/ksevelyar/idempotent-server/blob/main/services/net/wireguard.nix).
+Skynet is a virtual network that connects hosts across internet providers without manual router configuration.
 
 ## 1. Create amnesia wg secret
 Generate and encrypt the private key, then print its public key for the hub:
