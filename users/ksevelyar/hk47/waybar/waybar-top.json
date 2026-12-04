@@ -35,8 +35,4 @@
     "on-click": "wpaperctl next",
     "on-click-right": "wpaperctl previous",
   },
-  "custom/sep": {
-    "format": "  ",
-    "interval": "once"
-  },
 }

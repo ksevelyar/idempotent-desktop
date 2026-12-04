@@ -27,7 +27,6 @@ args @ {
   disko.devices = {
     disk = {
       main = {
-        # disko-install will override this with: --disk main /dev/sdx
         device = "/dev/sdx";
         type = "disk";
         content = {
@@ -115,6 +114,7 @@ args @ {
   environment.systemPackages = with pkgs; [
     inputs.shodan.packages.${pkgs.stdenv.hostPlatform.system}.default
     xray
+    zellij
     zoxide
     bat
     fd

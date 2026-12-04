@@ -9,6 +9,9 @@
   services.passSecretService.enable = true;
   programs.browserpass.enable = true;
 
+  # NOTE: GParted uses pkexec for elevation.
+  security.polkit.enablePkexecWrapper = true;
+
   environment.systemPackages = with pkgs; [
     cliphist
     wl-clipboard

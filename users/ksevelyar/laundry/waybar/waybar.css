@@ -52,9 +52,11 @@ window#waybar {
     100% { color: #c6ff00; }
 }
 
-#battery.warning:not(.charging),
-#battery.critical:not(.charging) {
-    background-color: transparent;
+#battery {
+    background: transparent;
+}
+
+#battery.warning.discharging {
     animation-name: battery-acid;
     animation-duration: 8s;
     animation-timing-function: linear;

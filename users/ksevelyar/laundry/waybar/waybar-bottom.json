@@ -21,16 +21,13 @@
   ],
   "battery": {
     "states": {
-      "warning": 25,
-      "critical": 15
+      "warning": 25
     },
     "format": "<span color='#6a6a7a'>󰁹</span> {capacity}%",
     "format-charging": "<span color='#6a6a7a'>󰚥</span> {capacity}%",
     "format-plugged": "<span color='#6a6a7a'>󰚥</span> {capacity}%",
     "format-warning": "󰁹 {capacity}%",
-    "format-critical": "󰁹 {capacity}%",
     "format-plugged-warning": "󰚥 {capacity}%",
-    "format-plugged-critical": "󰚥 {capacity}%",
     "tooltip-format": "{time}",
     "format-time": "{H}:{M}",
   },
@@ -66,22 +63,8 @@
       }
     }
   },
-  "cpu": {
-    "format": "<span color='#6a6a7a'></span> {usage}%"
-  },
-  "memory": {
-    "format": "<span color='#6a6a7a'> </span>{percentage}%"
-  },
   "custom/sep": {
     "format": "  ",
     "interval": "once"
-  },
-  "custom/spotify": {
-    "exec": "playerctl --player=spotify metadata --format '<span color=\"#6a6a7a\"></span> {{ artist }} - {{ title }}' 2>/dev/null | sed 's/&/\\&amp;/g'",
-    "tooltip": false,
-    "interval": 5,
-    "exec-if": "pgrep -f spotify",
-    "on-click": "playerctl --player=spotify play-pause",
-    "on-click-right": "playerctl --player=spotify next",
   },
 }
