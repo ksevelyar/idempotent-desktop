@@ -1,5 +1,21 @@
 -- https://neovim.io/doc/user/lua-guide.html#lua-guide
 
+-- cd to the nearest project root (containing .git) on startup
+vim.api.nvim_create_autocmd('VimEnter', {
+  callback = function()
+    local file = vim.api.nvim_buf_get_name(0)
+    if file == '' then return end
+    local roots = vim.fs.find('.git', {
+      path = vim.fn.fnamemodify(file, ':p:h'),
+      upward = true,
+      type = 'directory',
+    })
+    if roots[1] then
+      vim.fn.chdir(vim.fs.dirname(roots[1]))
+    end
+  end,
+})
+
 -- Function to go to the last known cursor position
 local function goto_last_position()
   if vim.fn.line("'\"") >= 1 and vim.fn.line("'\"") <= vim.fn.line("$") and not vim.bo.filetype:match('commit') then
@@ -88,7 +104,7 @@ vim.keymap.set('n', ";", ":")
 vim.keymap.set('n', "<leader>y", ":%y+<cr>")
 
 vim.keymap.set('n', '<leader>t', ":NvimTreeToggle<cr>")
-vim.keymap.set('n', '<leader>f', ":NvimTreeFindFile<cr>")
+vim.keymap.set('n', '<leader>f', ":NvimTreeFindFile!<cr>")
 
 vim.keymap.set('n', '<leader>c', ':normal gcc<CR>', { desc = 'Toggle comment line' })
 vim.keymap.set('v', '<leader>c', '<Esc>:normal gvgc<CR>', { desc = 'Toggle comment block' })
@@ -278,8 +294,8 @@ cmp.setup({
 
 local silent = { noremap = true, silent = true }
 vim.keymap.set('n', '<space>e', vim.diagnostic.open_float, silent)
-vim.keymap.set('n', '[d', vim.diagnostic.goto_prev, silent)
-vim.keymap.set('n', ']d', vim.diagnostic.goto_next, silent)
+vim.keymap.set('n', '[d', function() vim.diagnostic.jump({ count = -1 }) end, silent)
+vim.keymap.set('n', ']d', function() vim.diagnostic.jump({ count = 1 }) end, silent)
 vim.keymap.set('n', '<space>q', vim.diagnostic.setloclist, silent)
 
 -- # lualine
