@@ -32,6 +32,7 @@ args @ {
     ../packages/absolutely-proprietary.nix
     ../packages/common.nix
     ../packages/3d-print.nix
+    ../packages/blender.nix
     ../packages/games.nix
     ../packages/pass.nix
     ../packages/spotify.nix
@@ -57,7 +58,6 @@ args @ {
     ffmpeg
     aria2
     android-tools
-    blender
   ];
 
   home-manager.users.ksevelyar = {
