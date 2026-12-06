@@ -56,7 +56,6 @@
         LONGITUDE = toString config.location.longitude;
       };
     };
-
   in
     with pkgs; [
       vanilla-dmz

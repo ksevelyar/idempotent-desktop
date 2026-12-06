@@ -34,6 +34,7 @@ hl.config({
     touchpad = { natural_scroll = false, tap_to_click = true },
   },
   misc = {
+    enable_anr_dialog = false,
     disable_hyprland_logo = true,
     force_default_wallpaper = 0,
     mouse_move_enables_dpms = true,
