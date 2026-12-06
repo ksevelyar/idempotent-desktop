@@ -1,0 +1,27 @@
+{
+    "brim_type": "no_brim",
+    "elefant_foot_compensation": "0",
+    "from": "User",
+    "gap_infill_speed": "40",
+    "inherits": "0.12mm Fine @Creality Ender3 Pro 0.4",
+    "internal_solid_infill_speed": "40",
+    "min_skirt_length": "30",
+    "name": "0.12mm-ender-3",
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "0.12mm-ender-3",
+    "reduce_infill_retraction": "0",
+    "seam_position": "aligned_back",
+    "skirt_loops": "5",
+    "skirt_speed": "20",
+    "sparse_infill_density": "100%",
+    "sparse_infill_speed": "40",
+    "top_surface_speed": "40",
+    "travel_speed": "120",
+    "version": "2.3.1.10",
+    "wall_loops": "3"
+}

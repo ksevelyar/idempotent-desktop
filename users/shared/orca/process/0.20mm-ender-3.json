@@ -1,0 +1,28 @@
+{
+    "brim_type": "brim_ears",
+    "brim_width": "8",
+    "elefant_foot_compensation": "0",
+    "from": "User",
+    "gap_infill_speed": "40",
+    "inherits": "0.20mm Standard @Creality Ender3 Pro 0.4",
+    "internal_solid_infill_speed": "40",
+    "min_skirt_length": "50",
+    "name": "0.20mm-ender-3",
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "0.20mm-ender-3",
+    "reduce_crossing_wall": "1",
+    "skirt_distance": "4",
+    "skirt_loops": "0",
+    "sparse_infill_density": "100%",
+    "sparse_infill_pattern": "rectilinear",
+    "sparse_infill_speed": "40",
+    "top_surface_speed": "40",
+    "travel_speed": "100",
+    "version": "2.3.1.10",
+    "wall_loops": "5"
+}
