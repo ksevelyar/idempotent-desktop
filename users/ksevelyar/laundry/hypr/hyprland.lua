@@ -48,42 +48,37 @@ for workspace_number, workspace_name in ipairs(workspace_names) do
   hl.workspace_rule({ workspace = tostring(workspace_number), default_name = workspace_name, persistent = persistent_workspaces[workspace_number] or false })
 end
 
-local workspace_programs = {
-  ["special:bluetooth"] = "blueman-manager",
-  ["special:nemo"] = "nemo",
-  ["special:spotify"] = "spotify",
-  ["special:notes"] = "alacritty -e nvim ~/notes/tmp.md",
-  ["special:pulseaudio"] = "pavucontrol",
-}
-hl.on("workspace.created", function(workspace)
-  local program = workspace_programs[workspace.addressable_name]
-  if program and workspace.is_empty then
-    hl.exec_cmd(program, { workspace = workspace.addressable_name .. " silent" })
-  end
-end)
-
 local scratchpad_positions = {
-  "0 (monitor_h/2)",
-  "(monitor_w/2) (monitor_h/2)",
-  "0 26",
-  "(monitor_w/2) 26",
+  "4 ((monitor_h/2)+2)",
+  "((monitor_w/2)+2) ((monitor_h/2)+2)",
+  "4 30",
+  "((monitor_w/2)+2) 30",
 }
 for number, position in ipairs(scratchpad_positions) do
   hl.window_rule({
     name = "alacritty-" .. number,
     match = { class = "alacritty-" .. number },
     float = true,
-    size = "(monitor_w*0.5) (monitor_h*0.5-26)",
+    size = "((monitor_w/2)-6) ((monitor_h/2)-32)",
     move = position,
   })
 end
-hl.window_rule({
-  name = "notes",
-  match = { class = "notes" },
-  float = true,
-  size = "(monitor_w*0.8) (monitor_h*0.8)",
-  move = "(monitor_w*0.1) (monitor_h*0.1)",
-})
+local scratchpads = {
+  { key = "SUPER + N", class = "notes", command = "alacritty --class notes -e nvim ~/notes/tmp.md" },
+  { key = "SUPER + M", class = "chrome-open.spotify.com__-Default", command = "spotify" },
+  { key = "F7", class = "blueman-manager", command = "blueman-manager" },
+  { key = "F8", class = "org.pulseaudio.pavucontrol", command = "pavucontrol" },
+  { key = "SUPER + S", class = "nemo", command = "nemo" },
+}
+for _, scratchpad in ipairs(scratchpads) do
+  hl.window_rule({
+    name = scratchpad.class,
+    match = { class = "^" .. scratchpad.class:gsub("%.", "[.]") .. "$" },
+    float = true,
+    size = "(monitor_w*0.8) (monitor_h*0.8)",
+    move = "(monitor_w*0.1) (monitor_h*0.1)",
+  })
+end
 
 local function toggle_scratchpad(window_class, command)
   local active_workspace = hl.get_active_workspace()
@@ -108,11 +103,9 @@ for number = 1, 4 do
     toggle_scratchpad("alacritty-" .. number, "alacritty --class alacritty-" .. number)
   end)
 end
-hl.bind("SUPER + N", function() toggle_scratchpad("notes", "alacritty --class notes -e nvim ~/notes/tmp.md") end)
-hl.bind("SUPER + M", hl.dsp.workspace.toggle_special("spotify"))
-hl.bind("F7", hl.dsp.workspace.toggle_special("bluetooth"))
-hl.bind("F8", hl.dsp.workspace.toggle_special("pulseaudio"))
-hl.bind("SUPER + S", hl.dsp.workspace.toggle_special("nemo"))
+for _, scratchpad in ipairs(scratchpads) do
+  hl.bind(scratchpad.key, function() toggle_scratchpad(scratchpad.class, scratchpad.command) end)
+end
 
 hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("SUPER + O", hl.dsp.exec_cmd("systemctl suspend"))

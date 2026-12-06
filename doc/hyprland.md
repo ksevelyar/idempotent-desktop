@@ -23,6 +23,9 @@
 `mod t` Telegram
 
 ## Scratchpads
+
+`mod n` Toggle notes
+
 `mod s` Toggle Nemo
 
 `mod m` Toggle Spotify
