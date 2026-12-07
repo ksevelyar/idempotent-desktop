@@ -29,6 +29,7 @@ args @ {
 
     ../packages/absolutely-proprietary.nix
     ../packages/common.nix
+    ../packages/playwright.nix
     ../packages/wayland-common.nix
     ../packages/3d-print.nix
     ../packages/electronics.nix

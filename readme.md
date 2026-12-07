@@ -13,9 +13,13 @@
 * [Neovim with LSP and TS](https://github.com/ksevelyar/idempotent-desktop/blob/main/users/shared/nvim/init.lua) that automatically loads Nix flakes
 * Tiling with [Hyprland](https://github.com/ksevelyar/idempotent-desktop/blob/main/users/ksevelyar/hk47/hypr/hyprland.lua)
 * [Fish](doc/fish.md), direnv, alacritty, ripgrep, fd, fzf, [zoxide][zoxide], [delta][delta]
-* [Shodan](https://github.com/ksevelyar/shodan), a terminal agent with switchable system prompts and token-efficient tools
-* Pixel color picker
 * Screenshot and screen recording
+* Pixel color picker
+
+## Agents
+* [Shodan](https://github.com/ksevelyar/shodan), a terminal agent with switchable system prompts and token-efficient tools
+* [Blender with MCP](packages/blender.nix)
+* [Playwright CLI](packages/playwright.nix)
 
 ## Security
 * [Encrypted root with LUKS2](doc/encrypted-root.md)

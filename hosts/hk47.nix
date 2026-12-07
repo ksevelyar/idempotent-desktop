@@ -31,6 +31,7 @@ args @ {
     ../packages/wayland-common.nix
     ../packages/absolutely-proprietary.nix
     ../packages/common.nix
+    ../packages/playwright.nix
     ../packages/3d-print.nix
     ../packages/blender.nix
     ../packages/games.nix
