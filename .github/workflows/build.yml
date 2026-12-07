@@ -14,7 +14,7 @@ jobs:
       with:
         name: idempotent-desktop
         authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
-    - run: nix fmt -- --check --exclude ./.git .
+    - run: nix fmt -- --check .
     - run: nix flake check
     - run: nix build .#nixosConfigurations.usb-persistent.config.system.build.toplevel
     - run: nix build .#nixosConfigurations.usb-persistent.pkgs.discord-canary

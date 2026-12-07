@@ -76,12 +76,6 @@
             nix path-info -rSh "$system_path" | tail -n 1 | awk '{print $2, $3}'
           '';
         })
-        (pkgs.writeShellApplication {
-          name = "format";
-          text = ''
-            nix fmt -- --exclude ./.git .
-          '';
-        })
       ];
     };
 

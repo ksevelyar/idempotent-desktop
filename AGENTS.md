@@ -1,1 +1,1 @@
-run `nix fmt . --exclude ./.git .` after changes
+run `nix fmt .` after changes
