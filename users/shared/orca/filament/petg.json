@@ -1,6 +1,6 @@
 {
     "close_fan_the_first_x_layers": [
-        "10"
+        "19"
     ],
     "compatible_printers": [
         "Creality Ender-3 Pro 0.4 nozzle"
@@ -48,7 +48,7 @@
         "0.3"
     ],
     "reduce_fan_stop_start_freq": [
-        "0"
+        "1"
     ],
     "slow_down_for_layer_cooling": [
         "0"
