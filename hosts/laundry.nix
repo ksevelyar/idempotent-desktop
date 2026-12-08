@@ -158,10 +158,6 @@ args @ {
 
   environment.systemPackages = with pkgs; [
     curlie
-
-    vmpk
-    qsynth
-    qjackctl
   ];
 
   console.font = "${pkgs.terminus_font}/share/consolefonts/ter-u32n.psf.gz";
