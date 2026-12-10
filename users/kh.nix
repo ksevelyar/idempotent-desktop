@@ -19,6 +19,8 @@ in {
 
   home-manager = {
     users.${user} = {
+      home.file.".pi/agent/settings.json".source = ./kh/pi/settings.json;
+      home.file.".pi/agent/AGENTS.md".source = ./kh/pi/AGENTS.md;
       home.file."wallpapers/season-01-gas-station-by-dutchtide.png".source = ../assets/wallpapers/season-01-gas-station-by-dutchtide.png;
     };
   };
