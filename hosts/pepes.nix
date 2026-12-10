@@ -49,6 +49,33 @@ in {
     ../services/net/avahi.nix
   ];
 
+  age.secrets.amneziawg-pepes.file = ../secrets/kh/amneziawg-pepes.age;
+
+  networking.wg-quick.interfaces.skynet = {
+    type = "amneziawg";
+    address = ["10.10.10.4/24"];
+    privateKeyFile = config.age.secrets.amneziawg-pepes.path;
+    extraOptions = {
+      Jc = 4;
+      Jmin = 8;
+      Jmax = 80;
+      S1 = 41;
+      S2 = 72;
+      H1 = 213421;
+      H2 = 425731;
+      H3 = 739391;
+      H4 = 923743;
+    };
+    peers = [
+      {
+        publicKey = "8RzCwFfyGkZ0Yu/uoO+Du2+v+lT8fY0ERoPO0RQvlBU=";
+        endpoint = "212.109.193.139:444";
+        allowedIPs = ["10.10.10.0/24"];
+        persistentKeepalive = 25;
+      }
+    ];
+  };
+
   services.xray = {
     enable = true;
     settingsFile = config.age.secrets.kh-xray-json.path;

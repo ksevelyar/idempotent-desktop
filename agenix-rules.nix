@@ -22,6 +22,7 @@ in {
 
   # kh
   "secrets/kh/xray-xhttp.age".publicKeys = [kh pepes];
+  "secrets/kh/amneziawg-pepes.age".publicKeys = [kh pepes];
 
   # kavarkon
   "secrets/kavarkon/xray-xhttp.age".publicKeys = [kavarkon speedDemon];
