@@ -10,19 +10,9 @@
   "modules-left": [
     "custom/wallpaper",
   ],
-  "modules-center": [
-    "idle_inhibitor"
-  ],
   "modules-right": [
     "disk",
   ],
-  "idle_inhibitor": {
-      "format": "{icon}",
-      "format-icons": {
-          "activated": "",
-          "deactivated": "<span color='#6a6a7a'></span>"
-      }
-  },
   "disk": {
     "interval": 60,
     "path": "/",

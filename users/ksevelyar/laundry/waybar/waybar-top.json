@@ -12,19 +12,9 @@
     "custom/sep",
     "custom/weather",
   ],
-  "modules-center": [
-    "idle_inhibitor"
-  ],
   "modules-right": [
     "disk",
   ],
-  "idle_inhibitor": {
-      "format": "{icon}",
-      "format-icons": {
-          "activated": "",
-          "deactivated": ""
-      }
-  },
   "disk": {
     "interval": 60,
     "path": "/",
