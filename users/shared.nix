@@ -59,6 +59,7 @@
         ./shared/firefox.nix
         ./shared/neovim.nix
         ./shared/pi.nix
+        ./shared/shodan.nix
       ];
 
       home.stateVersion = "26.05";

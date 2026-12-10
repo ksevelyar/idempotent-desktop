@@ -1,16 +1,11 @@
-* Ask questions if anything is unclear, never guess.
+Ask clarifying questions when requirements are unclear.
 
-## Env
-* if you need missing dependency use nix to run it without installing:
-nix run --inputs-from . nixpkgs#python3 -- -c 'print("hello")'
+Before changes, research the relevant source code and documentation. Propose an actionable plan with idiomatic solutions.
 
-## Style
-* Hungarian notation is forbidden
-* Write self descriptive code, never abbreviate and never add comments: every local binding, function, and namespace gets a descriptive name like minimum_kick_speed, not min_kick.
-* Name every non-obvious value with a local binding at its place of use, so functions stay whole and readable.
-* Start function names with a verb.
-* Extract a constant to the top of the file only when at least two places use it; never move a single-use value out of its function body.
+Use uniquely numbered headers across top-level sections in the response; use numbers for nested points, so the user can refer to each one.
 
-## Documentation
-* When writing markdown, avoid em dashes, bold, italics, semicolons and →, use #, ##, and ### for heading structure, and use * for list markers.
-* be very concise, every word matters
+Do not add new comments, use semantic names instead.
+
+Do not introduce similarly named symbols, such as modules, functions, or types, that serve similar purposes.
+
+Use Nix to run missing dependencies: nix run nixpkgs#python3.

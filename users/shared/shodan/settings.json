@@ -1,0 +1,57 @@
+{
+  "default_provider": "openai",
+  "providers": {
+    "llama": {
+      "address": "http://127.0.0.1:8080",
+      "default_model": "Inkling-2-Mini-UD-IQ3_XXS",
+      "models": [
+        {
+          "name": "Inkling-2-Mini-UD-IQ3_XXS",
+          "slot": 4,
+          "thinking_level": "low"
+        },
+        {
+          "name": "Qwen3-VL-8B-Instruct-Q4_K_M",
+          "slot": 5
+        }
+      ]
+    },
+    "openai": {
+      "default_model": "gpt-6.1-terra",
+      "models": [
+        {
+          "name": "gpt-6.1-terra",
+          "slot": 1,
+          "thinking_level": "high"
+        },
+        {
+          "name": "gpt-6-luna",
+          "slot": 2,
+          "thinking_level": "high"
+        }
+      ]
+    },
+    "openrouter": {
+      "default_model": "z-ai/glm-5.3-flash",
+      "models": [
+        {
+          "name": "z-ai/glm-5.3-flash",
+          "thinking_level": "low",
+          "slot": 3
+        }
+      ]
+    }
+  },
+  "proxy": {
+    "providers": [
+      "openai",
+      "openrouter"
+    ],
+    "url": "socks5h://127.0.0.1:2081"
+  },
+  "mcp": {
+    "blender": {
+      "command": ["blender-mcp"]
+    }
+  }
+}
