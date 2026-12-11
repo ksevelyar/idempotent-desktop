@@ -14,4 +14,4 @@ mcp_servers: []
 * Do not introduce similarly named symbols, such as modules, functions, or types, that serve similar purposes.
 
 ## Review
-Review your changes for style, accidental complexity, idiomacy and what you think is important.
+Review your changes for style, accidental complexity, idiomacy and correctness.
