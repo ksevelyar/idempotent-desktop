@@ -21,7 +21,8 @@
       ln -s ${pkgs.playwright-test}/lib/node_modules/playwright-core "$pkg_dir/node_modules/playwright-core"
 
       wrapProgram "$out/bin/playwright-cli" \
-        --set PLAYWRIGHT_BROWSERS_PATH "${pkgs.playwright-driver.browsers}"
+        --set PLAYWRIGHT_BROWSERS_PATH "${pkgs.playwright-driver.browsers}" \
+        --set-default PLAYWRIGHT_MCP_BROWSER chromium
     '';
   };
 in {

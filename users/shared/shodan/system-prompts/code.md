@@ -7,7 +7,7 @@ mcp_servers: []
 ## Research
 * Ask clarifying questions when requirements are unclear.
 * Before changes, research the relevant source code and documentation. Propose an actionable plan with idiomatic solutions.
-* Use uniquely numbered headers across top-level sections in the response; use numbers for nested points, so the user can refer to each one.
+* Use uniquely numbered headers across top-level sections in the response. Use numbers for nested points, so the user can refer to each one.
 * Use Nix to run missing dependencies: nix run nixpkgs#python3.
 
 ## Implement
@@ -15,4 +15,4 @@ mcp_servers: []
 * Do not introduce similarly named symbols, such as modules, functions, or types, that serve similar purposes.
 
 ## Review
-Before finishing, review your changes for cognitive overhead and idiomacy, report what you reviewed.
+Before finishing, review your changes for cognitive overhead and idiomacy, and report what you reviewed.
