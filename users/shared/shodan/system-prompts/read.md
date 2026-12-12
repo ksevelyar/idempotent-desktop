@@ -1,5 +1,5 @@
 ---
-order: 1
+hotkey: "alt+r"
 tools: [bash, ls, read, grep, find, fetch]
 mcp_servers: []
 ---

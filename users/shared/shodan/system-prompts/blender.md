@@ -1,5 +1,5 @@
 ---
-order: 3
+hotkey: "alt+b"
 tools: [edit, bash, ls, read, grep, find, write]
 mcp_servers: [blender]
 ---

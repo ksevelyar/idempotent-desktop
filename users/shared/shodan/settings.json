@@ -7,12 +7,12 @@
       "models": [
         {
           "name": "Inkling-2-Mini-UD-IQ3_XXS",
-          "slot": 4,
+          "hotkey": "ctrl+4",
           "thinking_level": "low"
         },
         {
           "name": "Qwen3-VL-8B-Instruct-Q4_K_M",
-          "slot": 5
+          "hotkey": "ctrl+5"
         }
       ]
     },
@@ -21,12 +21,12 @@
       "models": [
         {
           "name": "gpt-6.1-terra",
-          "slot": 1,
+          "hotkey": "ctrl+1",
           "thinking_level": "high"
         },
         {
           "name": "gpt-6-luna",
-          "slot": 2,
+          "hotkey": "ctrl+2",
           "thinking_level": "high"
         }
       ]
@@ -37,7 +37,7 @@
         {
           "name": "z-ai/glm-5.3-flash",
           "thinking_level": "low",
-          "slot": 3
+          "hotkey": "ctrl+3"
         }
       ]
     }

@@ -1,5 +1,6 @@
 ---
-order: 0
+default: true
+hotkey: "alt+c"
 tools: [edit, bash, ls, read, grep, find, write, fetch]
 mcp_servers: []
 ---
@@ -14,4 +15,4 @@ mcp_servers: []
 * Do not introduce similarly named symbols, such as modules, functions, or types, that serve similar purposes.
 
 ## Review
-Review your changes for style, accidental complexity, idiomacy and correctness.
+Before finishing, review your changes for cognitive overhead and idiomacy, report what you reviewed.
