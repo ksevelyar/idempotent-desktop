@@ -6,13 +6,14 @@
       "default_model": "Inkling-2-Mini-UD-IQ3_XXS",
       "models": [
         {
-          "name": "Inkling-2-Mini-UD-IQ3_XXS",
-          "hotkey": "ctrl+4",
+          "name": "inkling2-code",
+          "hotkey": "ctrl+5",
           "thinking_level": "low"
         },
         {
-          "name": "Qwen3-VL-8B-Instruct-Q4_K_M",
-          "hotkey": "ctrl+5"
+          "name": "qwen4-code",
+          "hotkey": "ctrl+6",
+          "thinking_level": "low"
         }
       ]
     },
@@ -38,6 +39,11 @@
           "name": "z-ai/glm-5.3-flash",
           "thinking_level": "low",
           "hotkey": "ctrl+3"
+        },
+        {
+          "name": "deepseek/deepseek-v4.1-flash-1214",
+          "thinking_level": "low",
+          "hotkey": "ctrl+4"
         }
       ]
     }

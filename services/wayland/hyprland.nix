@@ -1,8 +1,8 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
+  imports = [
+    ./waybar-weather.nix
+  ];
+
   # NOTE: use gtk file dialogs in qt apps like telegram
   xdg.autostart.enable = true;
   xdg.portal = {
@@ -41,38 +41,20 @@
     };
   };
 
-  environment.systemPackages = let
-    waybar-weather = pkgs.rustPlatform.buildRustPackage {
-      name = "waybar-weather";
-      version = "0.1.0";
-      src = pkgs.lib.cleanSource ../../services/wayland/waybar-weather;
-      cargoLock = {
-        lockFile = ../../services/wayland/waybar-weather/Cargo.lock;
-      };
-      doCheck = false;
+  environment.systemPackages = with pkgs; [
+    vanilla-dmz
+    dracula-theme
+    dracula-icon-theme
 
-      env = {
-        LATITUDE = toString config.location.latitude;
-        LONGITUDE = toString config.location.longitude;
-      };
-    };
-  in
-    with pkgs; [
-      vanilla-dmz
-      dracula-theme
-      dracula-icon-theme
-
-      sunsetr
-      hyprlock
-      hypridle
-      wpaperd
-      hyprpicker
-      rofi
-      waybar
-      grim
-      slurp
-      jq
-
-      waybar-weather
-    ];
+    sunsetr
+    hyprlock
+    hypridle
+    wpaperd
+    hyprpicker
+    rofi
+    waybar
+    grim
+    slurp
+    jq
+  ];
 }

@@ -13,6 +13,4 @@ mcp_servers: []
 ## Implement
 * Do not add new comments, use semantic names instead.
 * Do not introduce similarly named symbols, such as modules, functions, or types, that serve similar purposes.
-
-## Review
-Before finishing, review your changes for cognitive overhead and idiomacy, and report what you reviewed.
+* Work iteratively, review each iteration for accidental complexity, cognitive overhead, redundant wrappers, style. Fix iteration before moving to the next one

@@ -143,41 +143,19 @@
         "shodan": "shodan"
       }
     },
-    "rust-overlay": {
-      "inputs": {
-        "nixpkgs": [
-          "shodan",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796734815,
-        "narHash": "sha256-16u9PWMkrOfMsOO8p2urejRYNYy7N71Dotu7C5t1x08=",
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "rev": "00937cecb042acd8f76a06824f4af5c2fad1b043",
-        "type": "github"
-      },
-      "original": {
-        "owner": "oxalica",
-        "repo": "rust-overlay",
-        "type": "github"
-      }
-    },
     "shodan": {
       "inputs": {
         "flake-utils": "flake-utils",
         "nixpkgs": [
           "nixpkgs"
-        ],
-        "rust-overlay": "rust-overlay"
+        ]
       },
       "locked": {
-        "lastModified": 1797092370,
-        "narHash": "sha256-wYGeNU2Euss9J7/vKWgiNimMlYU/f3ugf0JM/VedHtw=",
+        "lastModified": 1797319978,
+        "narHash": "sha256-/Oi28kAsWKXah7ARwhacBCENjvyI1SKr5lu/8EmOqq8=",
         "owner": "ksevelyar",
         "repo": "shodan",
-        "rev": "abccdcb516952bf1cce3fdf20f61d7f1c01c6d15",
+        "rev": "2c86df56ddaf821c77ae672f60b579f5f45a09a8",
         "type": "github"
       },
       "original": {
