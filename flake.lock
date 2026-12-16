@@ -151,11 +151,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797319978,
-        "narHash": "sha256-/Oi28kAsWKXah7ARwhacBCENjvyI1SKr5lu/8EmOqq8=",
+        "lastModified": 1797452458,
+        "narHash": "sha256-DBAShdHQ6Ixp3rLLZ0ydxCeLHl2FurP4L1qSj7/FgXs=",
         "owner": "ksevelyar",
         "repo": "shodan",
-        "rev": "2c86df56ddaf821c77ae672f60b579f5f45a09a8",
+        "rev": "7b7cf041151cd9ac5703f47d1c50318ef9b2c6bc",
         "type": "github"
       },
       "original": {
