@@ -169,6 +169,7 @@
       home.file.".config/rofimoji.rc".source = lib.mkDefault ../users/shared/rofi/rofimoji.rc;
 
       home.file.".config/alacritty/alacritty.toml".source = lib.mkDefault ../users/shared/alacritty/alacritty.toml;
+      home.file.".config/kitty/kitty.conf".source = lib.mkDefault ../users/shared/kitty/kitty.conf;
 
       home.file.".config/imv/config".source = lib.mkDefault ../users/shared/imv/config;
       home.file.".config/mpv/mpv.conf".source = lib.mkDefault ../users/shared/mpv/mpv.conf;

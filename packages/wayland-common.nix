@@ -37,6 +37,7 @@
     mumble
 
     alacritty
+    kitty
     foot
 
     gparted

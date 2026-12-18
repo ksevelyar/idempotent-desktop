@@ -7,12 +7,12 @@
       "models": [
         {
           "name": "inkling2-code",
-          "hotkey": "ctrl+5",
+          "hotkey": "ctrl+9",
           "thinking_level": "low"
         },
         {
           "name": "qwen4-code",
-          "hotkey": "ctrl+6",
+          "hotkey": "ctrl+0",
           "thinking_level": "low"
         }
       ]
@@ -33,17 +33,22 @@
       ]
     },
     "openrouter": {
-      "default_model": "z-ai/glm-5.3-flash",
+      "default_model": "mistralai/mistral-5-flash",
       "models": [
         {
-          "name": "z-ai/glm-5.3-flash",
-          "thinking_level": "low",
+          "name": "mistralai/mistral-5-nano",
+          "thinking_level": "high",
           "hotkey": "ctrl+3"
         },
         {
-          "name": "deepseek/deepseek-v4.1-flash-1214",
-          "thinking_level": "low",
+          "name": "mistralai/mistral-5-flash",
+          "thinking_level": "high",
           "hotkey": "ctrl+4"
+        },
+        {
+          "name": "deepseek/deepseek-v4.1-flash-1214",
+          "thinking_level": "high",
+          "hotkey": "ctrl+5"
         }
       ]
     }
