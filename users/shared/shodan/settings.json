@@ -3,7 +3,7 @@
   "providers": {
     "llama": {
       "address": "http://127.0.0.1:8080",
-      "default_model": "Inkling-2-Mini-UD-IQ3_XXS",
+      "default_model": "inkling2-code",
       "models": [
         {
           "name": "inkling2-code",
@@ -13,6 +13,17 @@
         {
           "name": "qwen4-code",
           "hotkey": "ctrl+0",
+          "thinking_level": "low"
+        }
+      ]
+    },
+    "radiance": {
+      "address": "http://127.0.0.1:8000",
+      "default_model": "inkling2-code",
+      "models": [
+        {
+          "name": "inkling2-code",
+          "hotkey": "ctrl+8",
           "thinking_level": "low"
         }
       ]
