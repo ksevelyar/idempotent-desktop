@@ -10,11 +10,16 @@ jobs:
     - uses: cachix/install-nix-action@v31
       with:
         nix_path: nixpkgs=channel:nixos-unstable
-    - uses: cachix/cachix-action@v17
-      with:
-        name: idempotent-desktop
-        authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
+        extra_nix_config: |
+          extra-substituters = https://cache.rusty-cluster.net
+          extra-trusted-public-keys = cache.rusty-cluster.net-1:SjshNzbd/UPs9xqlh+rzpWEPicyA7FgyCB/a6ORlGHA=
     - run: nix fmt -- --check .
     - run: nix flake check
-    - run: nix build .#nixosConfigurations.usb-persistent.config.system.build.toplevel
-    - run: nix build .#nixosConfigurations.usb-persistent.pkgs.discord-canary
+    - run: nix build --out-link result-system .#nixosConfigurations.usb-persistent.config.system.build.toplevel
+    - run: nix build --out-link result-discord .#nixosConfigurations.usb-persistent.pkgs.discord-canary
+    - name: Publish to binary cache
+      env:
+        NIX_BIN_UPLOAD_TOKEN: ${{ secrets.NIX_BIN_UPLOAD_TOKEN }}
+      run: |
+        nix run --inputs-from . nix-bin#client -- --server https://cache.rusty-cluster.net ./result-system
+        nix run --inputs-from . nix-bin#client -- --server https://cache.rusty-cluster.net ./result-discord

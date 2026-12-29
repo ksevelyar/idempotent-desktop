@@ -6,7 +6,8 @@
   };
 
   # NOTE: required for element
-  services.passSecretService.enable = true;
+  services.gnome.gnome-keyring.enable = true;
+  services.gnome.gcr-ssh-agent.enable = false;
   programs.browserpass.enable = true;
 
   # NOTE: GParted uses pkexec for elevation.

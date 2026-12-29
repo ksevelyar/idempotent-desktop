@@ -3,28 +3,23 @@
   "providers": {
     "llama": {
       "address": "http://127.0.0.1:8080",
-      "default_model": "inkling2-code",
+      "default_model": "muse-glimmer-1.5",
       "models": [
         {
-          "name": "inkling2-code",
-          "hotkey": "ctrl+9",
-          "thinking_level": "low"
-        },
-        {
-          "name": "qwen4-code",
+          "name": "muse-glimmer-1.5",
           "hotkey": "ctrl+0",
-          "thinking_level": "low"
+          "thinking_level": "high"
         }
       ]
     },
-    "radiance": {
-      "address": "http://127.0.0.1:8000",
-      "default_model": "inkling2-code",
+    "strata": {
+      "address": "http://127.0.0.1:18080",
+      "default_model": "muse-glimmer-1.5",
       "models": [
         {
-          "name": "inkling2-code",
-          "hotkey": "ctrl+8",
-          "thinking_level": "low"
+          "name": "muse-glimmer-1.5",
+          "hotkey": "ctrl+9",
+          "thinking_level": "high"
         }
       ]
     },

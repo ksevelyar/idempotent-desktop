@@ -100,6 +100,26 @@
         "type": "github"
       }
     },
+    "nix-bin": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798583770,
+        "narHash": "sha256-4AUayfNZ2JueLN2kp+HeL52WQqCVZXNObikazYLIc/M=",
+        "owner": "ksevelyar",
+        "repo": "nix-bin",
+        "rev": "214454ee4333142d9a7f2a50364ec84fae2a577b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ksevelyar",
+        "repo": "nix-bin",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1796465000,
@@ -138,6 +158,7 @@
         "disko": "disko",
         "flake-programs-sqlite": "flake-programs-sqlite",
         "home-manager": "home-manager",
+        "nix-bin": "nix-bin",
         "nixpkgs": "nixpkgs",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "shodan": "shodan"
@@ -151,11 +172,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798311364,
-        "narHash": "sha256-iv6nMhkdanoToTJqKWw7EiHxtd4uHE0nQo/z6kXVapo=",
+        "lastModified": 1798542256,
+        "narHash": "sha256-GcS+BZvy3v8JUfF+GvTtYNHCh53b1Jd3Tj70RKsGYyA=",
         "owner": "ksevelyar",
         "repo": "shodan",
-        "rev": "3cc37a4b9b3eb2f9e8c0657ec6b51809da086c84",
+        "rev": "94367090c40b654ec0e130dc67e0b73c05b3abc0",
         "type": "github"
       },
       "original": {

@@ -15,6 +15,9 @@
     disko.url = "github:nix-community/disko/latest";
     disko.inputs.nixpkgs.follows = "nixpkgs";
 
+    nix-bin.url = "github:ksevelyar/nix-bin";
+    nix-bin.inputs.nixpkgs.follows = "nixpkgs";
+
     shodan.url = "github:ksevelyar/shodan";
     shodan.inputs.nixpkgs.follows = "nixpkgs";
   };
@@ -27,6 +30,7 @@
     agenix,
     disko,
     shodan,
+    nix-bin,
     nixpkgs-unstable,
   } @ inputs: let
     pkgs = (import nixpkgs) {

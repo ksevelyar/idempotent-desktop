@@ -1,4 +1,10 @@
-{pkgs, ...}: {
+{
+  inputs,
+  pkgs,
+  ...
+}: {
+  environment.systemPackages = [inputs.nix-bin.packages.${pkgs.stdenv.hostPlatform.system}.client];
+
   system.stateVersion = "25.05";
 
   documentation.enable = false;
@@ -19,12 +25,8 @@
       stalled-download-timeout = 20;
       fallback = true;
 
-      extra-substituters = [
-        "https://idempotent-desktop.cachix.org"
-      ];
-      extra-trusted-public-keys = [
-        "idempotent-desktop.cachix.org-1:21i2Mb/mrJ9XcfmksWpaYMr78ZPbwxhX/BwSS1X+PRw="
-      ];
+      extra-substituters = ["https://cache.rusty-cluster.net"];
+      extra-trusted-public-keys = ["cache.rusty-cluster.net-1:SjshNzbd/UPs9xqlh+rzpWEPicyA7FgyCB/a6ORlGHA="];
     };
   };
 }

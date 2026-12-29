@@ -21,14 +21,14 @@ fzf --fish | source
 zoxide init fish | source
 
 function b
-    sudo nixos-rebuild switch --show-trace
+    sudo nixos-rebuild switch --show-trace $argv
     or return
 
-    if test -z "$CACHIX_AUTH_TOKEN"
+    if test -z "$NIX_BIN_UPLOAD_TOKEN"
         return 0
     end
 
-    cachix push idempotent-desktop /run/current-system
+    nix-bin --server https://cache.rusty-cluster.net /run/current-system
 end
 
 function pgen # pgen learn/edx.org
