@@ -34,7 +34,6 @@
     search = "nix search nixpkgs";
     wipe-user-packages = "nix-env -e '*'";
     inspect-store = "nix path-info -rSh /run/current-system | sort -k2h ";
-    cachix-push = "cachix push idempotent-desktop /run/current-system";
 
     v = "nvim";
 

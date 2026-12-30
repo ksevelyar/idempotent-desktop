@@ -26,7 +26,6 @@
     strace
     nix-tree
     bat
-    cachix
     ccze
     file
     fzf

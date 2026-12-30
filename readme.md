@@ -6,7 +6,7 @@
 ## Overview
 * Multiple [hosts](https://github.com/ksevelyar/idempotent-desktop/tree/main/hosts), each containing multiple [users](https://github.com/ksevelyar/idempotent-desktop/tree/main/users)
 * All hosts are connected with [WireGuard](doc/amnesia-wg.md) and RustDesk
-* Build custom packages once and share them between all nodes with Cachix
+* Build custom packages once and share them between all nodes with [nix-bin](https://github.com/ksevelyar/nix-bin)
 * [Persistent USB](doc/persistent-usb.md) for quick setup and maintenance of workstations
 
 ## Linux as an IDE
