@@ -46,7 +46,10 @@ args @ {
   networking.hostName = "tv";
   networking.interfaces.enp2s0.useDHCP = true;
   networking.useDHCP = false;
-  networking.networkmanager.enable = true; # run nmtui for wi-fi
+  networking.networkmanager = {
+    enable = true;
+    wifi.powersave = false;
+  };
 
   # http://localhost:8384/
   services = {
